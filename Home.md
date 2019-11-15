@@ -4,4 +4,8 @@ Welcome to the Bio-AI_project wiki!
 
 ## Eplison
 
-The epsilon value is implemented to add exploration functionality to the algorithm. By adding randomness to the search space the algorithm may explore unknown territory instead of being greedy. This exploration capability is not necessary in the mountain car environment due to its simplicity, but is necessary in more complex optimization search spaces. The best results in the mountain car environment is obtained without epsilon, and resulted in solving the problem after 300-400 episodes, and obtaining a stable q-table resulting in success approximately every time after 1000 episodes.
+The epsilon value is implemented to add exploration functionality to the algorithm. By adding randomness to the search space the algorithm may explore unknown territory instead of being greedy. This exploration capability is necessary in the mountain car environment to optimize the time used to reach the goal. 
+
+## Q tables
+
+Q-tables is saved in an external file after simulation to analyze the performance. This file is ~ 1gb if #episodes is 25 000 and every q-table is saved.
